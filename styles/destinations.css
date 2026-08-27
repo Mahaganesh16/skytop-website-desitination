@@ -595,9 +595,47 @@
 
 /* Tour Categories Showcase Responsive Media Queries */
 @media (max-width: 992px) {
-
   .destinations-page .dest-row-1,
-  .destinations-page .dest-row-2 {
+  .destinations-page .dest-row-2,
+  .destinations-page .dest-row-60-40,
+  .destinations-page .dest-row-40-60,
+  .destinations-page .dest-row-30-70,
+  .destinations-page .dest-row-70-30,
+  .destinations-page .dest-row-50-50 {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .destinations-page .dest-card {
+    height: 280px;
+  }
+}
+
+@media (max-width: 767px) {
+  .destinations-page .destinations-showcase-grid {
+    padding: 0 16px;
+  }
+
+  .destinations-page .dest-card {
+    height: 240px;
+  }
+
+  .destinations-page .hero-bg-collage {
+    gap: 10px;
+  }
+
+  .destinations-page .col-outer .collage-card {
+    width: 110px;
+    height: 140px;
+  }
+
+  .destinations-page .col-inner .collage-card {
+    width: 120px;
+    height: 170px;
+  }
+
+  .destinations-page .col-center .card-tall {
+    width: 140px;
+    height: 240px;
   }
 }
