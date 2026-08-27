@@ -26,13 +26,16 @@
 .destinations-page .destinations-hero {
   position: relative;
   min-height: 95vh;
+  height: 95vh;
+  min-height: 95dvh;
+  height: 95dvh;
   background-color: #FFFFFF;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 90px 24px 100px;
+  padding: 40px 24px;
   overflow: hidden;
   color: #ffffff;
 }
@@ -305,9 +308,15 @@
 @media (max-width: 767px) {
   .destinations-page .destinations-hero {
     position: relative;
-    min-height: auto;
-    height: auto;
-    padding: 70px 16px 40px;
+    min-height: 95vh;
+    height: 95vh;
+    min-height: 95dvh;
+    height: 95dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 16px;
     overflow: hidden;
   }
 
